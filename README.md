@@ -1,8 +1,7 @@
 # AgroVision: Satellite-Based Orchard Stress Mapping
 
 ### Team: AgroVision
-**Members:** Rishil Patel & Devarsh Shroff  
-**Affiliation:** San Jose State University  
+**Members:** Rishil Patel & Devarsh Shroff    
 
 ---
 
