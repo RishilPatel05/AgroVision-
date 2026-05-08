@@ -1,0 +1,6 @@
+{
+  "name": "Remix: AgroVision",
+  "description": "Satellite-based orchard stress mapping providing growers with an overview of healthy vs stressed zones based on Sentinel-2 multi-spectral imagery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
