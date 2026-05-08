@@ -9,6 +9,24 @@
 ## 🚀 Project Overview
 AgroVision is an AI-powered intelligence platform designed for precision agriculture. It leverages **Sentinel-2 Multi-Spectral Imagery** to detect and map vegetation stress in California orchards. By utilizing advanced machine learning (XGBoost), the platform identifies stress signals before they become visible to the naked eye.
 
+## 🏗️ System Architecture & Pipeline
+Our pipeline is designed for scalability and scientific integrity. Below is the end-to-end data flow:
+
+```mermaid
+graph TD
+    A[GeoJSON Orchard Boundaries] --> B[Planetary Computer API]
+    B --> C[Sentinel-2 L2A Median Composites]
+    C --> D[3000 Samples / Tile Extraction]
+    D --> E[Temporal Feature Engineering - EVI & GCI]
+    E --> F{Feature Selection}
+    F -->|Included| G[Training: EVI/GCI Medians, Trends, Variance]
+    F -->|Excluded| H[Labels: NDRE/NDMI Bottom 25%]
+    G --> I[XGBoost Classifier Suite]
+    I --> J[Actionable Intelligence Dashboard]
+    J --> K[Spatial Stress Maps & Prioritized Action Plans]
+
+ ``` 
+
 ## 🛠 Key Features
 - **Predictive Engine:** Uses XGBoost to achieve **AUC ~0.91-0.97** in stress detection.
 - **Leakage-Free Methodology:** Excludes labeling indices (NDVI/NDRE/NDMI) from training to ensure true signal recovery.
