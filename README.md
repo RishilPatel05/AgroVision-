@@ -53,3 +53,7 @@ graph TD
 
 ## 📈 Results
 Our findings confirm that vegetation stress is a multi-spectral response that can be independently recovered from indices not used in the labeling process, proving a robust
+
+## 🙏 Acknowledgement
+We are deeply grateful to Ryan DiNubilo for his steadfast support and dedicated mentorship. His willingness to help at every turn made a significant difference.
+
